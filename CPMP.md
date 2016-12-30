@@ -53,4 +53,4 @@ Now, if you need a deeper change in how you interact with the user, you might ne
 
 ## The flow
 
-![image](https://cloud.githubusercontent.com/assets/12057269/21557764/a1dc33d8-cdf6-11e6-90fa-b6a533b2acd6.png)
+![image](https://cloud.githubusercontent.com/assets/12057269/21558290/0a812d3e-cdfd-11e6-8fa8-8becdc1493cf.png)
