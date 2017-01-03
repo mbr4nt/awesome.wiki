@@ -9,6 +9,10 @@ Consists of:
 - Model
 - Product
 
+## The flow
+
+![image](https://cloud.githubusercontent.com/assets/12057269/21558290/0a812d3e-cdfd-11e6-8fa8-8becdc1493cf.png)
+
 ### The Controller
 
 The controller has a pointer to the propBag, the model and the product. It's the only component which is aware of all the others. After all, it controls things.
@@ -55,6 +59,3 @@ Because the propBag is unaware of the controller, it can be coupled to different
 
 Now, if you need a deeper change in how you interact with the user, you might need a new propBag too. Let's say in this "mode" you are going to open more props to be configured. Maybe now you allow specials? No problem, make a new controller and a new propBag capable of operating the same model and product. All your validation, 3d, 2d and part list will be there unchanged.
 
-## The flow
-
-![image](https://cloud.githubusercontent.com/assets/12057269/21558290/0a812d3e-cdfd-11e6-8fa8-8becdc1493cf.png)
